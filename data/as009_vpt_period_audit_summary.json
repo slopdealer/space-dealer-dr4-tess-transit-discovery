@@ -1,0 +1,138 @@
+{
+  "n_vpt_confirmed_hosts": 221,
+  "counts": {
+    "SPURIOUS_PERIOD_ALIAS": 133,
+    "EXACT_1X_LT1PCT": 66,
+    "HARMONIC_INTEGER_ALIAS": 20,
+    "NEAR_1X_1_TO_5PCT": 2
+  },
+  "exact_1x_pct": 29.86,
+  "harmonic_pct": 9.05,
+  "spurious_alias_pct": 60.18,
+  "median_p_gaia_spurious": 1.4892,
+  "median_p_nea_spurious": 3.6528,
+  "median_ntransit_exact": 17.0,
+  "median_ntransit_spurious": 10.0,
+  "bright_spurious_examples": [
+    {
+      "source_id": "1560420854826284928",
+      "pl_name": "HD 118203 b",
+      "gmag": 7.9213395,
+      "p_gaia_d": 0.646396,
+      "p_nea_d": 6.134978,
+      "ratio": 0.10536,
+      "rade_nea": 12.78,
+      "num_in_transit": 11,
+      "transit_depth_mmag": 4.921,
+      "period_class": "SPURIOUS_PERIOD_ALIAS"
+    },
+    {
+      "source_id": "2188906825165621120",
+      "pl_name": "TOI-1431 b",
+      "gmag": 8.001168,
+      "p_gaia_d": 0.719771,
+      "p_nea_d": 2.650237,
+      "ratio": 0.27159,
+      "rade_nea": 16.7,
+      "num_in_transit": 24,
+      "transit_depth_mmag": 5.123,
+      "period_class": "SPURIOUS_PERIOD_ALIAS"
+    },
+    {
+      "source_id": "328636019723252096",
+      "pl_name": "WASP-33 b",
+      "gmag": 8.095611,
+      "p_gaia_d": 0.542205,
+      "p_nea_d": 1.21987,
+      "ratio": 0.44448,
+      "rade_nea": 17.86,
+      "num_in_transit": 12,
+      "transit_depth_mmag": 18.659,
+      "period_class": "SPURIOUS_PERIOD_ALIAS"
+    },
+    {
+      "source_id": "1076970406751899008",
+      "pl_name": "KELT-24 b",
+      "gmag": 8.261209,
+      "p_gaia_d": 14.858841,
+      "p_nea_d": 5.551493,
+      "ratio": 2.67655,
+      "rade_nea": 12.71,
+      "num_in_transit": 10,
+      "transit_depth_mmag": 10.522,
+      "period_class": "SPURIOUS_PERIOD_ALIAS"
+    },
+    {
+      "source_id": "2908664557091200768",
+      "pl_name": "TOI-431 d",
+      "gmag": 8.815616,
+      "p_gaia_d": 62.150404,
+      "p_nea_d": 12.46103,
+      "ratio": 4.98758,
+      "rade_nea": 3.29,
+      "num_in_transit": 18,
+      "transit_depth_mmag": 11.591,
+      "period_class": "SPURIOUS_PERIOD_ALIAS"
+    },
+    {
+      "source_id": "3607877948613218304",
+      "pl_name": "TOI-778 b",
+      "gmag": 9.011428,
+      "p_gaia_d": 1.896094,
+      "p_nea_d": 4.633611,
+      "ratio": 0.4092,
+      "rade_nea": 15.4,
+      "num_in_transit": 11,
+      "transit_depth_mmag": 8.931,
+      "period_class": "SPURIOUS_PERIOD_ALIAS"
+    },
+    {
+      "source_id": "651935220461650560",
+      "pl_name": "KELT-17 b",
+      "gmag": 9.225679,
+      "p_gaia_d": 0.564124,
+      "p_nea_d": 3.080172,
+      "ratio": 0.18315,
+      "rade_nea": 17.09,
+      "num_in_transit": 10,
+      "transit_depth_mmag": 8.103,
+      "period_class": "SPURIOUS_PERIOD_ALIAS"
+    },
+    {
+      "source_id": "359678187913760384",
+      "pl_name": "HAT-P-60 b",
+      "gmag": 9.581129,
+      "p_gaia_d": 1.335488,
+      "p_nea_d": 4.794781,
+      "ratio": 0.27853,
+      "rade_nea": 18.28,
+      "num_in_transit": 8,
+      "transit_depth_mmag": 6.896,
+      "period_class": "SPURIOUS_PERIOD_ALIAS"
+    },
+    {
+      "source_id": "1242084170974175232",
+      "pl_name": "WASP-14 b",
+      "gmag": 9.662882,
+      "p_gaia_d": 0.681854,
+      "p_nea_d": 2.24375,
+      "ratio": 0.30389,
+      "rade_nea": 15.47,
+      "num_in_transit": 11,
+      "transit_depth_mmag": 7.74,
+      "period_class": "SPURIOUS_PERIOD_ALIAS"
+    },
+    {
+      "source_id": "5313031504751276032",
+      "pl_name": "TOI-677 b",
+      "gmag": 9.677055,
+      "p_gaia_d": 0.599887,
+      "p_nea_d": 11.236598,
+      "ratio": 0.05339,
+      "rade_nea": 13.11,
+      "num_in_transit": 28,
+      "transit_depth_mmag": 1.486,
+      "period_class": "SPURIOUS_PERIOD_ALIAS"
+    }
+  ]
+}

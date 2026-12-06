@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this Gaia DR4 x TESS transit audit, period-alias study, or GPU-SMC candidate vetting catalog, please cite this repository."
+title: "Adversarial 8-Year TESS, WCS Pixel, Gaia DR4 RVS, and GPU-SMC Bayesian Audit of Gaia DR4 Planetary Transit Candidates (AS-009)"
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+date-released: "2026-12-06"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-tess-transit-discovery"
+keywords:
+  - Gaia DR4
+  - TESS
+  - transiting exoplanets
+  - period aliasing
+  - eclipsing binaries
+  - Bayesian validation

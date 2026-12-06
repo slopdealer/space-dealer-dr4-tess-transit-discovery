@@ -1,0 +1,842 @@
+{
+  "stage": "AS-009_stage2_tess_vetting",
+  "generated_utc": "2026-12-06T14:54:27Z",
+  "wall_sec": 1681.78,
+  "controls_tested": 12,
+  "controls_with_tess_lc": 12,
+  "controls_recovered_in_tess": 11,
+  "uncat_bright_tested": 169,
+  "uncat_with_tess_lc": 152,
+  "uncat_recovered_in_tess": 91,
+  "status_breakdown_uncat": {
+    "TESS_NOT_RECOVERED": 61,
+    "TESS_EB_OR_FP": 59,
+    "KILLED_LEVEL3": 25,
+    "NO_TESS_LC": 17,
+    "TIER1_NEW_DR4_TESS_PLANET_CANDIDATE": 6,
+    "PRIOR_ARCHIVAL_VARIABLE_OR_PLANET": 1
+  },
+  "n_tier1_new_planet_candidates": 6,
+  "n_prior_archival_variable_or_planet": 1,
+  "tier1_new_planet_candidates": [
+    {
+      "stage2_v": 2,
+      "source_id": "4188862366637869056",
+      "is_control": false,
+      "known_name": "nan",
+      "ra": 297.527303,
+      "dec": -12.68235,
+      "gmag": 12.09,
+      "tic": 48068132,
+      "tic_tmag": 11.672,
+      "tic_rad_rsun": 1.39175,
+      "rstar_gaia_rsun": 1.167,
+      "teff_k": 6459.5,
+      "p_gaia_d": 1.99928,
+      "dur_gaia_h": 3.35,
+      "depth_gaia_ppm": 10413.5,
+      "n_gaia_in_transit": 18,
+      "n_tess_sectors_avail": 3,
+      "sectors_loaded": [
+        {
+          "sector": 54,
+          "prov": "QLP",
+          "n_pts": 1006
+        },
+        {
+          "sector": 81,
+          "prov": "QLP",
+          "n_pts": 9411
+        },
+        {
+          "sector": 92,
+          "prov": "QLP",
+          "n_pts": 9062
+        }
+      ],
+      "n_sectors_loaded": 3,
+      "tess_baseline_d": 1058.46,
+      "fit": {
+        "p_gaia_d": 1.99928,
+        "p_locked_d": 1.99928,
+        "dp_over_p_pct": 0.0,
+        "t0_gaia_near_bjd": 2460531.77473,
+        "t0_locked_bjd": 2460531.81634,
+        "phase_shift_cycles": 0.0208,
+        "locked_1p": {
+          "ok": true,
+          "n_in": 1383,
+          "n_transits": 31,
+          "depth_ppm": 10628.4,
+          "err_white_ppm": 71.4,
+          "err_cal_ppm": 143.0,
+          "snr_white": 148.94,
+          "snr_cal": 74.33,
+          "sap_depth_ppm": 10759.2,
+          "sap_over_pdc": 1.012,
+          "odd_depth_ppm": 10756.7,
+          "even_depth_ppm": 10485.6,
+          "odd_even_sigma": 1.34,
+          "sec05_depth_ppm": -113.5,
+          "sec05_snr": -0.79,
+          "max_oot_dip_ppm": 122.0,
+          "max_oot_dip_snr": 0.85,
+          "ellip_amp_ppm": -102.8,
+          "ellip_snr": -0.8,
+          "wing_over_core_ratio": 0.7
+        },
+        "alias_2p_sec05_snr": 47.87,
+        "alias_2p_odd_even_diff": 271.1,
+        "exact_gaia_ephem_snr_cal": 63.38,
+        "recovery_mode": "GAIA_EPHEMERIS"
+      },
+      "rstar_used_rsun": 1.392,
+      "rp_tess_re": 15.65,
+      "rp_tess_rjup": 1.396,
+      "stage2_kills": [],
+      "recovered_in_tess": true,
+      "level3": {
+        "sector_tpf": 54,
+        "tpf_ok": true,
+        "wcs_xy": [
+          5.51,
+          5.48
+        ],
+        "n_in_tpf": 158,
+        "tgt_exact_pix_dip_snr": 2.1,
+        "tgt_3x3_max_dip_snr": 7.53,
+        "global_peak_xy": [
+          5,
+          5
+        ],
+        "global_peak_dip_snr": 7.53,
+        "peak_offset_pix": 0.7,
+        "peak_offset_arcsec": 14.8,
+        "dip_centroid_offset_pix": 0.22,
+        "dip_centroid_offset_arcsec": 4.5,
+        "on_target_pass": true,
+        "gaia_n_nbr_42as": 21,
+        "gaia_contam_21as": 0.024,
+        "gaia_contam_42as": 0.5195,
+        "brightest_nbr_sep_arcsec": 57.33,
+        "brightest_nbr_dg": 1.35,
+        "vizier_variable_eb_hits": {
+          "vsx": [],
+          "tess_eb_prsa22": [],
+          "asassn_var": []
+        },
+        "exofop_ctois": [],
+        "exofop_tois": [],
+        "exofop_obs_notes_count": 0
+      },
+      "level3_kills": [],
+      "status": "TIER1_NEW_DR4_TESS_PLANET_CANDIDATE"
+    },
+    {
+      "stage2_v": 2,
+      "source_id": "5622490972222910080",
+      "is_control": false,
+      "known_name": "nan",
+      "ra": 134.27284,
+      "dec": -37.413979,
+      "gmag": 12.496,
+      "tic": 190943559,
+      "tic_tmag": 12.2492,
+      "tic_rad_rsun": 1.58639,
+      "rstar_gaia_rsun": 1.384,
+      "teff_k": 7653.8,
+      "p_gaia_d": 6.326711,
+      "dur_gaia_h": 5.27,
+      "depth_gaia_ppm": 11000.5,
+      "n_gaia_in_transit": 20,
+      "n_tess_sectors_avail": 4,
+      "sectors_loaded": [
+        {
+          "sector": 8,
+          "prov": "QLP",
+          "n_pts": 747
+        },
+        {
+          "sector": 9,
+          "prov": "QLP",
+          "n_pts": 940
+        },
+        {
+          "sector": 62,
+          "prov": "QLP",
+          "n_pts": 9648
+        },
+        {
+          "sector": 89,
+          "prov": "QLP",
+          "n_pts": 11042
+        }
+      ],
+      "n_sectors_loaded": 4,
+      "tess_baseline_d": 2228.67,
+      "fit": {
+        "p_gaia_d": 6.326711,
+        "p_locked_d": 6.326458,
+        "dp_over_p_pct": -0.004,
+        "t0_gaia_near_bjd": 2460012.59739,
+        "t0_locked_bjd": 2460012.53148,
+        "phase_shift_cycles": -0.0104,
+        "locked_1p": {
+          "ok": true,
+          "n_in": 895,
+          "n_transits": 15,
+          "depth_ppm": 9016.4,
+          "err_white_ppm": 122.1,
+          "err_cal_ppm": 219.8,
+          "snr_white": 73.82,
+          "snr_cal": 41.03,
+          "sap_depth_ppm": 9102.1,
+          "sap_over_pdc": 1.01,
+          "odd_depth_ppm": 8682.6,
+          "even_depth_ppm": 9159.3,
+          "odd_even_sigma": 1.53,
+          "sec05_depth_ppm": 34.5,
+          "sec05_snr": 0.16,
+          "max_oot_dip_ppm": 446.1,
+          "max_oot_dip_snr": 2.03,
+          "ellip_amp_ppm": 116.4,
+          "ellip_snr": 1.22,
+          "wing_over_core_ratio": 0.577
+        },
+        "alias_2p_sec05_snr": 35.23,
+        "alias_2p_odd_even_diff": 476.7,
+        "exact_gaia_ephem_snr_cal": 29.68,
+        "recovery_mode": "GAIA_EPHEMERIS"
+      },
+      "rstar_used_rsun": 1.586,
+      "rp_tess_re": 16.43,
+      "rp_tess_rjup": 1.466,
+      "stage2_kills": [],
+      "recovered_in_tess": true,
+      "level3": {
+        "sector_tpf": 8,
+        "tpf_ok": true,
+        "wcs_xy": [
+          5.74,
+          5.12
+        ],
+        "n_in_tpf": 30,
+        "tgt_exact_pix_dip_snr": 6.29,
+        "tgt_3x3_max_dip_snr": 14.87,
+        "global_peak_xy": [
+          5,
+          4
+        ],
+        "global_peak_dip_snr": 14.87,
+        "peak_offset_pix": 1.34,
+        "peak_offset_arcsec": 28.2,
+        "dip_centroid_offset_pix": 0.22,
+        "dip_centroid_offset_arcsec": 4.6,
+        "on_target_pass": true,
+        "gaia_n_nbr_42as": 26,
+        "gaia_contam_21as": 0.0194,
+        "gaia_contam_42as": 0.3818,
+        "brightest_nbr_sep_arcsec": 23.83,
+        "brightest_nbr_dg": 1.67,
+        "vizier_variable_eb_hits": {
+          "vsx": [],
+          "tess_eb_prsa22": [],
+          "asassn_var": []
+        },
+        "exofop_ctois": [],
+        "exofop_tois": [],
+        "exofop_obs_notes_count": 0
+      },
+      "level3_kills": [],
+      "status": "TIER1_NEW_DR4_TESS_PLANET_CANDIDATE"
+    },
+    {
+      "stage2_v": 2,
+      "source_id": "4158814874212256384",
+      "is_control": false,
+      "known_name": "nan",
+      "ra": 271.844145,
+      "dec": -8.740368,
+      "gmag": 12.557,
+      "tic": 205067995,
+      "tic_tmag": 11.6808,
+      "tic_rad_rsun": 2.00326,
+      "rstar_gaia_rsun": 0.731,
+      "teff_k": 5906.6,
+      "p_gaia_d": 0.890837,
+      "dur_gaia_h": 1.72,
+      "depth_gaia_ppm": 8077.1,
+      "n_gaia_in_transit": 12,
+      "n_tess_sectors_avail": 1,
+      "sectors_loaded": [
+        {
+          "sector": 80,
+          "prov": "QLP",
+          "n_pts": 7405
+        }
+      ],
+      "n_sectors_loaded": 1,
+      "tess_baseline_d": 26.38,
+      "fit": {
+        "p_gaia_d": 2.344391,
+        "p_locked_d": 2.344391,
+        "dp_over_p_pct": 0.0,
+        "t0_gaia_near_bjd": 2460496.44442,
+        "t0_locked_bjd": 2460496.45161,
+        "phase_shift_cycles": 0.0031,
+        "locked_1p": {
+          "ok": true,
+          "n_in": 307,
+          "n_transits": 9,
+          "depth_ppm": 7245.5,
+          "err_white_ppm": 186.0,
+          "err_cal_ppm": 266.0,
+          "snr_white": 38.96,
+          "snr_cal": 27.24,
+          "sap_depth_ppm": 7245.5,
+          "sap_over_pdc": 1.0,
+          "odd_depth_ppm": 7577.8,
+          "even_depth_ppm": 6901.9,
+          "odd_even_sigma": 1.8,
+          "sec05_depth_ppm": 530.4,
+          "sec05_snr": 1.99,
+          "max_oot_dip_ppm": 471.6,
+          "max_oot_dip_snr": 1.77,
+          "ellip_amp_ppm": 39.4,
+          "ellip_snr": 0.27,
+          "wing_over_core_ratio": 0.772
+        },
+        "alias_2p_sec05_snr": 16.92,
+        "alias_2p_odd_even_diff": 675.9,
+        "exact_gaia_ephem_snr_cal": 20.84,
+        "recovery_mode": "BLIND_TESS_BLS_ALIAS_RECOVERY"
+      },
+      "rstar_used_rsun": 2.003,
+      "rp_tess_re": 18.6,
+      "rp_tess_rjup": 1.659,
+      "stage2_kills": [],
+      "recovered_in_tess": true,
+      "level3": {
+        "sector_tpf": 80,
+        "tpf_ok": true,
+        "wcs_xy": [
+          5.84,
+          5.63
+        ],
+        "n_in_tpf": 310,
+        "tgt_exact_pix_dip_snr": -10.67,
+        "tgt_3x3_max_dip_snr": 7.13,
+        "global_peak_xy": [
+          5,
+          5
+        ],
+        "global_peak_dip_snr": 7.13,
+        "peak_offset_pix": 1.05,
+        "peak_offset_arcsec": 22.1,
+        "dip_centroid_offset_pix": 0.8,
+        "dip_centroid_offset_arcsec": 16.9,
+        "on_target_pass": true,
+        "gaia_n_nbr_42as": 83,
+        "gaia_contam_21as": 0.0387,
+        "gaia_contam_42as": 0.1621,
+        "brightest_nbr_sep_arcsec": 54.44,
+        "brightest_nbr_dg": 2.41,
+        "vizier_variable_eb_hits": {
+          "vsx": [],
+          "tess_eb_prsa22": [],
+          "asassn_var": []
+        },
+        "exofop_ctois": [],
+        "exofop_tois": [],
+        "exofop_obs_notes_count": 0
+      },
+      "level3_kills": [],
+      "status": "TIER1_NEW_DR4_TESS_PLANET_CANDIDATE"
+    },
+    {
+      "stage2_v": 2,
+      "source_id": "2677654857695157248",
+      "is_control": false,
+      "known_name": "nan",
+      "ra": 335.265044,
+      "dec": -0.949062,
+      "gmag": 12.654,
+      "tic": 439851134,
+      "tic_tmag": 12.0947,
+      "tic_rad_rsun": 0.809976,
+      "rstar_gaia_rsun": 0.77,
+      "teff_k": 5313.5,
+      "p_gaia_d": 0.895881,
+      "dur_gaia_h": 0.5,
+      "depth_gaia_ppm": 7846.6,
+      "n_gaia_in_transit": 11,
+      "n_tess_sectors_avail": 4,
+      "sectors_loaded": [
+        {
+          "sector": 42,
+          "prov": "TESS-SPOC",
+          "n_pts": 1876
+        },
+        {
+          "sector": 55,
+          "prov": "TESS-SPOC",
+          "n_pts": 2802
+        },
+        {
+          "sector": 82,
+          "prov": "TESS-SPOC",
+          "n_pts": 10303
+        },
+        {
+          "sector": 92,
+          "prov": "QLP",
+          "n_pts": 9457
+        }
+      ],
+      "n_sectors_loaded": 4,
+      "tess_baseline_d": 1381.24,
+      "fit": {
+        "p_gaia_d": 12.958963,
+        "p_locked_d": 12.958963,
+        "dp_over_p_pct": 0.0,
+        "t0_gaia_near_bjd": 2460558.97077,
+        "t0_locked_bjd": 2460561.06297,
+        "phase_shift_cycles": 0.1614,
+        "locked_1p": {
+          "ok": true,
+          "n_in": 263,
+          "n_transits": 5,
+          "depth_ppm": 1688.8,
+          "err_white_ppm": 162.2,
+          "err_cal_ppm": 206.8,
+          "snr_white": 10.41,
+          "snr_cal": 8.17,
+          "sap_depth_ppm": 1594.7,
+          "sap_over_pdc": 0.944,
+          "odd_depth_ppm": 1720.9,
+          "even_depth_ppm": 1598.8,
+          "odd_even_sigma": 0.42,
+          "sec05_depth_ppm": 261.8,
+          "sec05_snr": 1.27,
+          "max_oot_dip_ppm": 964.6,
+          "max_oot_dip_snr": 4.66,
+          "ellip_amp_ppm": 69.8,
+          "ellip_snr": 1.34,
+          "wing_over_core_ratio": 1.061
+        },
+        "alias_2p_sec05_snr": 6.0,
+        "alias_2p_odd_even_diff": 122.1,
+        "exact_gaia_ephem_snr_cal": 0.09,
+        "recovery_mode": "BLIND_TESS_BLS_ALIAS_RECOVERY"
+      },
+      "rstar_used_rsun": 0.81,
+      "rp_tess_re": 3.63,
+      "rp_tess_rjup": 0.324,
+      "stage2_kills": [],
+      "recovered_in_tess": true,
+      "level3": {
+        "sector_tpf": 42,
+        "gaia_n_nbr_42as": 2,
+        "gaia_contam_21as": 0.0,
+        "gaia_contam_42as": 0.0521,
+        "brightest_nbr_sep_arcsec": 24.79,
+        "brightest_nbr_dg": 3.22,
+        "vizier_variable_eb_hits": {
+          "vsx": [
+            " 8099791\tGaia DR3 2677654857695157248  \t0\t335.26511\t -0.94909\tROT                           \t \t 12.630\t \tG         \t \t \t 12.660\t \tG       \t \t                   \t \tK"
+          ],
+          "tess_eb_prsa22": [],
+          "asassn_var": []
+        },
+        "exofop_ctois": [],
+        "exofop_tois": [],
+        "exofop_obs_notes_count": 0
+      },
+      "level3_kills": [],
+      "status": "TIER1_NEW_DR4_TESS_PLANET_CANDIDATE"
+    },
+    {
+      "stage2_v": 2,
+      "source_id": "2925716127016976000",
+      "is_control": false,
+      "known_name": "nan",
+      "ra": 103.011405,
+      "dec": -22.509912,
+      "gmag": 13.423,
+      "tic": 78685651,
+      "tic_tmag": 13.2347,
+      "tic_rad_rsun": 1.55919,
+      "rstar_gaia_rsun": 1.407,
+      "teff_k": 8010.6,
+      "p_gaia_d": 9.69368,
+      "dur_gaia_h": 5.96,
+      "depth_gaia_ppm": 20579.0,
+      "n_gaia_in_transit": 24,
+      "n_tess_sectors_avail": 4,
+      "sectors_loaded": [
+        {
+          "sector": 6,
+          "prov": "QLP",
+          "n_pts": 888
+        },
+        {
+          "sector": 7,
+          "prov": "QLP",
+          "n_pts": 1064
+        },
+        {
+          "sector": 33,
+          "prov": "QLP",
+          "n_pts": 3368
+        },
+        {
+          "sector": 87,
+          "prov": "QLP",
+          "n_pts": 8811
+        }
+      ],
+      "n_sectors_loaded": 4,
+      "tess_baseline_d": 2221.09,
+      "fit": {
+        "p_gaia_d": 9.69368,
+        "p_locked_d": 9.693292,
+        "dp_over_p_pct": -0.004,
+        "t0_gaia_near_bjd": 2460668.66821,
+        "t0_locked_bjd": 2460668.55653,
+        "phase_shift_cycles": -0.0115,
+        "locked_1p": {
+          "ok": true,
+          "n_in": 314,
+          "n_transits": 7,
+          "depth_ppm": 10786.5,
+          "err_white_ppm": 378.5,
+          "err_cal_ppm": 573.6,
+          "snr_white": 28.5,
+          "snr_cal": 18.81,
+          "sap_depth_ppm": 10841.3,
+          "sap_over_pdc": 1.005,
+          "odd_depth_ppm": 9162.6,
+          "even_depth_ppm": 11056.6,
+          "odd_even_sigma": 2.34,
+          "sec05_depth_ppm": 121.8,
+          "sec05_snr": 0.21,
+          "max_oot_dip_ppm": 961.1,
+          "max_oot_dip_snr": 1.68,
+          "ellip_amp_ppm": 407.8,
+          "ellip_snr": 2.08,
+          "wing_over_core_ratio": 0.552
+        },
+        "alias_2p_sec05_snr": 16.98,
+        "alias_2p_odd_even_diff": 1894.0,
+        "exact_gaia_ephem_snr_cal": 6.36,
+        "recovery_mode": "GAIA_EPHEMERIS"
+      },
+      "rstar_used_rsun": 1.559,
+      "rp_tess_re": 17.66,
+      "rp_tess_rjup": 1.576,
+      "stage2_kills": [],
+      "recovered_in_tess": true,
+      "level3": {
+        "sector_tpf": 6,
+        "tpf_ok": true,
+        "wcs_xy": [
+          5.07,
+          5.05
+        ],
+        "n_in_tpf": 12,
+        "tgt_exact_pix_dip_snr": 7.77,
+        "tgt_3x3_max_dip_snr": 7.77,
+        "global_peak_xy": [
+          5,
+          5
+        ],
+        "global_peak_dip_snr": 7.77,
+        "peak_offset_pix": 0.08,
+        "peak_offset_arcsec": 1.7,
+        "dip_centroid_offset_pix": 0.03,
+        "dip_centroid_offset_arcsec": 0.6,
+        "on_target_pass": true,
+        "gaia_n_nbr_42as": 22,
+        "gaia_contam_21as": 0.0782,
+        "gaia_contam_42as": 0.6478,
+        "brightest_nbr_sep_arcsec": 31.85,
+        "brightest_nbr_dg": 1.32,
+        "vizier_variable_eb_hits": {
+          "vsx": [
+            " 3230361\tGaia DR3 2925716127016976000  \t0\t103.01141\t-22.50992\tVAR                           \t \t 13.390\t \tG         \t \t \t 13.430\t \tG       \t \t     0.086760800000\t \tA"
+          ],
+          "tess_eb_prsa22": [],
+          "asassn_var": []
+        },
+        "exofop_ctois": [],
+        "exofop_tois": [],
+        "exofop_obs_notes_count": 0
+      },
+      "level3_kills": [],
+      "status": "TIER1_NEW_DR4_TESS_PLANET_CANDIDATE"
+    },
+    {
+      "stage2_v": 2,
+      "source_id": "5391265502266355328",
+      "is_control": false,
+      "known_name": "nan",
+      "ra": 160.715811,
+      "dec": -42.680794,
+      "gmag": 13.504,
+      "tic": 146812393,
+      "tic_tmag": 13.0427,
+      "tic_rad_rsun": 1.3041,
+      "rstar_gaia_rsun": 1.146,
+      "teff_k": 5893.3,
+      "p_gaia_d": 9.704027,
+      "dur_gaia_h": 2.81,
+      "depth_gaia_ppm": 18971.7,
+      "n_gaia_in_transit": 11,
+      "n_tess_sectors_avail": 6,
+      "sectors_loaded": [
+        {
+          "sector": 9,
+          "prov": "QLP",
+          "n_pts": 940
+        },
+        {
+          "sector": 10,
+          "prov": "QLP",
+          "n_pts": 879
+        },
+        {
+          "sector": 36,
+          "prov": "QLP",
+          "n_pts": 2606
+        },
+        {
+          "sector": 90,
+          "prov": "QLP",
+          "n_pts": 11132
+        },
+        {
+          "sector": 99,
+          "prov": "QLP",
+          "n_pts": 7138
+        },
+        {
+          "sector": 100,
+          "prov": "QLP",
+          "n_pts": 7843
+        }
+      ],
+      "n_sectors_loaded": 6,
+      "tess_baseline_d": 2553.67,
+      "fit": {
+        "p_gaia_d": 9.704027,
+        "p_locked_d": 9.704027,
+        "dp_over_p_pct": 0.0,
+        "t0_gaia_near_bjd": 2460772.78387,
+        "t0_locked_bjd": 2460772.79089,
+        "phase_shift_cycles": 0.0007,
+        "locked_1p": {
+          "ok": true,
+          "n_in": 348,
+          "n_transits": 12,
+          "depth_ppm": 20276.3,
+          "err_white_ppm": 260.4,
+          "err_cal_ppm": 282.8,
+          "snr_white": 77.86,
+          "snr_cal": 71.71,
+          "sap_depth_ppm": 20429.0,
+          "sap_over_pdc": 1.008,
+          "odd_depth_ppm": 19309.6,
+          "even_depth_ppm": 20913.3,
+          "odd_even_sigma": 4.01,
+          "sec05_depth_ppm": 532.5,
+          "sec05_snr": 1.88,
+          "max_oot_dip_ppm": 1126.9,
+          "max_oot_dip_snr": 3.99,
+          "ellip_amp_ppm": 55.5,
+          "ellip_snr": 0.64,
+          "wing_over_core_ratio": 0.874
+        },
+        "alias_2p_sec05_snr": 43.74,
+        "alias_2p_odd_even_diff": 1603.7,
+        "exact_gaia_ephem_snr_cal": 70.16,
+        "recovery_mode": "GAIA_EPHEMERIS"
+      },
+      "rstar_used_rsun": 1.304,
+      "rp_tess_re": 20.26,
+      "rp_tess_rjup": 1.807,
+      "stage2_kills": [],
+      "recovered_in_tess": true,
+      "level3": {
+        "sector_tpf": 9,
+        "tpf_ok": true,
+        "wcs_xy": [
+          5.08,
+          5.03
+        ],
+        "n_in_tpf": 12,
+        "tgt_exact_pix_dip_snr": 19.55,
+        "tgt_3x3_max_dip_snr": 19.55,
+        "global_peak_xy": [
+          5,
+          5
+        ],
+        "global_peak_dip_snr": 19.55,
+        "peak_offset_pix": 0.09,
+        "peak_offset_arcsec": 1.9,
+        "dip_centroid_offset_pix": 0.32,
+        "dip_centroid_offset_arcsec": 6.8,
+        "on_target_pass": true,
+        "gaia_n_nbr_42as": 9,
+        "gaia_contam_21as": 0.2082,
+        "gaia_contam_42as": 0.4779,
+        "brightest_nbr_sep_arcsec": 27.78,
+        "brightest_nbr_dg": 1.49,
+        "vizier_variable_eb_hits": {
+          "vsx": [],
+          "tess_eb_prsa22": [],
+          "asassn_var": []
+        },
+        "exofop_ctois": [],
+        "exofop_tois": [],
+        "exofop_obs_notes_count": 0
+      },
+      "level3_kills": [],
+      "status": "TIER1_NEW_DR4_TESS_PLANET_CANDIDATE"
+    }
+  ],
+  "prior_archival_hits": [
+    {
+      "stage2_v": 2,
+      "source_id": "5345417757181174144",
+      "is_control": false,
+      "known_name": "nan",
+      "ra": 175.626989,
+      "dec": -52.627412,
+      "gmag": 12.583,
+      "tic": 93622019,
+      "tic_tmag": 12.2008,
+      "tic_rad_rsun": 1.35733,
+      "rstar_gaia_rsun": 1.322,
+      "teff_k": 6205.0,
+      "p_gaia_d": 2.123864,
+      "dur_gaia_h": 2.72,
+      "depth_gaia_ppm": 11490.5,
+      "n_gaia_in_transit": 33,
+      "n_tess_sectors_avail": 6,
+      "sectors_loaded": [
+        {
+          "sector": 10,
+          "prov": "QLP",
+          "n_pts": 870
+        },
+        {
+          "sector": 37,
+          "prov": "QLP",
+          "n_pts": 2751
+        },
+        {
+          "sector": 64,
+          "prov": "QLP",
+          "n_pts": 10673
+        },
+        {
+          "sector": 90,
+          "prov": "QLP",
+          "n_pts": 11185
+        },
+        {
+          "sector": 99,
+          "prov": "QLP",
+          "n_pts": 7339
+        },
+        {
+          "sector": 100,
+          "prov": "QLP",
+          "n_pts": 8063
+        }
+      ],
+      "n_sectors_loaded": 6,
+      "tess_baseline_d": 2526.56,
+      "fit": {
+        "p_gaia_d": 2.123864,
+        "p_locked_d": 2.123864,
+        "dp_over_p_pct": 0.0,
+        "t0_gaia_near_bjd": 2460763.39468,
+        "t0_locked_bjd": 2460763.42871,
+        "phase_shift_cycles": 0.016,
+        "locked_1p": {
+          "ok": true,
+          "n_in": 2223,
+          "n_transits": 61,
+          "depth_ppm": 9788.8,
+          "err_white_ppm": 69.8,
+          "err_cal_ppm": 155.7,
+          "snr_white": 140.3,
+          "snr_cal": 62.86,
+          "sap_depth_ppm": 9809.8,
+          "sap_over_pdc": 1.002,
+          "odd_depth_ppm": 9937.9,
+          "even_depth_ppm": 9721.4,
+          "odd_even_sigma": 0.98,
+          "sec05_depth_ppm": 46.4,
+          "sec05_snr": 0.3,
+          "max_oot_dip_ppm": 174.6,
+          "max_oot_dip_snr": 1.12,
+          "ellip_amp_ppm": -97.6,
+          "ellip_snr": -1.2,
+          "wing_over_core_ratio": 0.801
+        },
+        "alias_2p_sec05_snr": 101.56,
+        "alias_2p_odd_even_diff": 216.5,
+        "exact_gaia_ephem_snr_cal": 71.69,
+        "recovery_mode": "GAIA_EPHEMERIS"
+      },
+      "rstar_used_rsun": 1.357,
+      "rp_tess_re": 14.65,
+      "rp_tess_rjup": 1.307,
+      "stage2_kills": [],
+      "recovered_in_tess": true,
+      "level3": {
+        "sector_tpf": 10,
+        "tpf_ok": true,
+        "wcs_xy": [
+          5.04,
+          5.25
+        ],
+        "n_in_tpf": 59,
+        "tgt_exact_pix_dip_snr": 3.1,
+        "tgt_3x3_max_dip_snr": 5.32,
+        "global_peak_xy": [
+          4,
+          5
+        ],
+        "global_peak_dip_snr": 5.32,
+        "peak_offset_pix": 1.07,
+        "peak_offset_arcsec": 22.5,
+        "dip_centroid_offset_pix": 0.08,
+        "dip_centroid_offset_arcsec": 1.6,
+        "on_target_pass": true,
+        "gaia_n_nbr_42as": 36,
+        "gaia_contam_21as": 0.0675,
+        "gaia_contam_42as": 0.3393,
+        "brightest_nbr_sep_arcsec": 40.55,
+        "brightest_nbr_dg": 1.73,
+        "vizier_variable_eb_hits": {
+          "vsx": [
+            " 4774944\tGaia DR3 5345417757181174144  \t0\t175.62714\t-52.62743\tEP                            \t \t 12.560\t \tG         \t \t \t 12.590\t \tG       \t \t     2.831660000000\t \tF"
+          ],
+          "tess_eb_prsa22": [],
+          "asassn_var": []
+        },
+        "exofop_ctois": [],
+        "exofop_tois": [],
+        "exofop_obs_notes_count": 0
+      },
+      "level3_kills": [
+        "KNOWN_VSX_EB_OR_PLANET"
+      ],
+      "status": "PRIOR_ARCHIVAL_VARIABLE_OR_PLANET"
+    }
+  ],
+  "all_results_count": 181
+}

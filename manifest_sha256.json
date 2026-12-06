@@ -1,0 +1,26 @@
+{
+  "bundle": "space-dealer-dr4-tess-transit-discovery",
+  "version": "1.0.0",
+  "files": {
+    ".zenodo.json": "63cbdb99a294bdadfbf7d7ffe38e51b4c50d324cb6a0bab5c41901b897ee2c1d",
+    "CITATION.cff": "8b0f2d8d62a0c071ed0be8772e4d3e49083ed048edbcb978452ad41ab2fff566",
+    "data/as009_stage1_summary.json": "d6ee20fd0f66f1aba304168d163fb20a81f8c8cb2f9dd7b2c3d674976f4b20a5",
+    "data/as009_stage2_all_vetted.csv": "65367c094db4956447db77d50ef00dc63480c571268b8825c554cf85bf5a0417",
+    "data/as009_stage2_vetting_summary.json": "664230248d04da18ae9637502940cba3de1c2664742e59802c2951f8590878e0",
+    "data/as009_stage3_gpu_smc_candidates.csv": "ccc334098725d15a6cecbc5787b7882054eeab867c1339c92e15da99f297c072",
+    "data/as009_stage3_gpu_smc_summary.json": "0e90c21cc38230d7a4f8023388e39ad861e3697fd1b97a81b8933c0ddf3d541c",
+    "data/as009_vpt_confirmed_planet_period_audit.csv": "03980fad0ed653edb5cfe9d4cfdb178efa6a7e6b9e20937e77593221acfc32cc",
+    "data/as009_vpt_period_audit_summary.json": "dc7fd305dcdd6aa293fd83a7834f60347bdf2fbde70b5ae7c13cfc7051185692",
+    "data/dr4_vari_planetary_transit_1007_audited.csv": "89099a9d1168b542952ce8eeda4f822a1d54dd5dff00ffb52c6689dd131c7921",
+    "data/dr4_vpt_clean_uncatalogued_shortlist.csv": "7945b03151b76a1032fb128472c1057058240106f17c06900e1f57acdee5a0e3",
+    "data/dr4_vpt_known_planet_controls_12.csv": "1184ab0ce7ca85e1e6c85822093a0aef58bca7cd79c8bfdbe61755d844fad791",
+    "figures/fig1_dr4_transit_period_alias_and_funnel.pdf": "97a632b04513a004eb74588a60502199684fb11b85b30b71976e1ed1e8a68689",
+    "figures/fig1_dr4_transit_period_alias_and_funnel.png": "c03d58d272227fd8c46ca9fac620dbab731633d34bf1683917ceb320774e8e23",
+    "figures/fig2_platinum_dr4_tess_discoveries.pdf": "d1100bc34cb79ec780a585ba8920a35da4b0f9c05f41b33343edd74acf5d68a8",
+    "figures/fig2_platinum_dr4_tess_discoveries.png": "eb980166532a2fffdeced85c2d6324ed9371f1189702752ee4bd8c9dbc1b041e",
+    "LICENSE": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4",
+    "README.md": "c105dbc97a591f66b49563fb8ea91d3add36c5d21a486de23f1d981593181276",
+    "scripts/make_as009_figures.py": "fcf8cf232b6779b0e79ab55087281e9696e3793ef789569a6b48a212d3835b48",
+    "verify_dr4_tess_transit_bundle.py": "2773632bdcab50f372afb86f55230ccd710e7117a869441d3891d45c70fc178b"
+  }
+}
