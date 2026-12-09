@@ -5,6 +5,8 @@
 
 > **Correction (9 December 2026).** One of the four giant-planet candidates reported below, `TIC 146812393` (`Gaia DR4 5391265502266355328`), is withdrawn. Gaia DR4 epoch radial velocities show a semi-amplitude of `10.3 +/- 2.5 km/s` at the transit period, in phase with the transits, so the companion is a low-mass star of about `0.11 M_sun`, not a planet. The source is listed among the excluded sources of Binnenfeld et al. 2026 (`arXiv:2612.03385`, Table 3, reason "Gaia RVs"), and we thank the authors of that study for reporting the problem. The original release read the catalogue column `radial_velocity_error` as a measure of velocity scatter. It is the uncertainty of the combined velocity and says nothing about variability. Two further candidates, `TIC 190943559` and `TIC 78685651`, have no usable velocity constraint and are downgraded to unvalidated transit candidates. `TIC 48068132` keeps its status. See the section "Correction: epoch radial-velocity test" below.
 
+> **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
+
 ## Key Verified Findings
 
 1. **60.2% Confirmed-Planet Period Aliasing in `gaiadr4.vari_planetary_transit`:** Across all **221** confirmed exoplanet hosts with orbital periods inside `gaiadr4.vari_planetary_transit` (`1,007` total rows), only **66 (29.9%)** match the true orbital period within 1%, **20 (9.0%)** hit an integer harmonic (`2x`, `0.5x`, `3x`, `1/3x`), **2 (0.9%)** fall within 1-5%, and **133 (60.2%)** carry non-harmonic spurious period aliases (median Gaia period `1.49 d` vs true `3.65 d`, driven by sparse sampling: median `10` vs `17` in-transit epochs). Blindly folding TESS or scheduling RV follow-up at the catalogued Gaia period misses ~60% of genuine planets.
@@ -44,3 +46,13 @@ Files added with this correction: `data/as009_epoch_rv_fold_summary.csv` (one ro
 ```bash
 python verify_dr4_tess_transit_bundle.py
 ```
+
+## Further catalogue entries (9 December 2026)
+
+A wider catalogue check run on 9 December 2026 found existing entries for the objects below that the text of this study does not mention. The check searched SIMBAD at the year-2000 position of each star and matched positions against AAVSO VSX, the ASAS-SN variable star catalogue, the ZTF catalogue of periodic variables (Chen et al. 2020) and the Multiple Star Catalog (Tokovinin 2018).
+
+Where the text above describes one of these objects as uncatalogued, new, absent from VSX or unclassified, this table supersedes that description. The measurements reported in this study are not changed by this section.
+
+| Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
+|---|---|---|---|---|---|
+| `2925716127016976000` | TIC 78685651 b (cand.) | Gaia DR3 2925716127016976000 | AAVSO VSX | VAR; period 0.086761 d | 0.04 |
