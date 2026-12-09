@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use this Gaia DR4 x TESS transit audit, period-alias study, or GPU-SMC candidate vetting catalog, please cite this repository."
-title: "Adversarial 8-Year TESS, WCS Pixel, Gaia DR4 RVS, and GPU-SMC Bayesian Audit of Gaia DR4 Planetary Transit Candidates (AS-009)"
+message: "If you use this Gaia DR4 x TESS transit audit, period-alias study, or SMC candidate vetting catalog, please cite this repository."
+title: "An 8-year TESS, pixel-level, Gaia DR4 radial-velocity and Bayesian false-positive audit of Gaia DR4 planetary transit candidates (AS-009)"
 type: dataset
 authors:
   - family-names: Russell
