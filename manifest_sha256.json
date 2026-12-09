@@ -25,6 +25,6 @@
     "LICENSE": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4",
     "README.md": "18b96fc7cf0e18b2cd5fc7a9d5802ee39aca99e66e85312770c043403c554ea7",
     "scripts/make_as009_figures.py": "fcf8cf232b6779b0e79ab55087281e9696e3793ef789569a6b48a212d3835b48",
-    "verify_dr4_tess_transit_bundle.py": "d71cab8f5f11ee75f0b769723ae4bd0afd59bbbd6ea34d830aac090e564d73ea"
+    "verify_dr4_tess_transit_bundle.py": "6c7898ed612d5b24c5c860e4a30198fd1b84c203e2affde4ff45a76b41f0367d"
   }
 }

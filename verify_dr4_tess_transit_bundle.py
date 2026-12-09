@@ -89,7 +89,7 @@ def main() -> int:
 
     banned = ["H:\\Projects", "C:\\Users", "/opt/zkgolf", "\u2014", "AstroCore", "AstroGuard", "GPUceratops", "Shovel"]
     leaks = []
-    for p in PACK.rglob("*"):
+    for p in [q for q in PACK.rglob("*") if ".git" not in q.parts]:
         if p.is_file() and p.suffix.lower() in (".md", ".json", ".cff", ".py", ".csv") and p.name != "verify_dr4_tess_transit_bundle.py":
             t = p.read_text(encoding="utf-8", errors="ignore")
             for b in banned:
