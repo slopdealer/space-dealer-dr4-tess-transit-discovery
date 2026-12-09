@@ -9,7 +9,7 @@
 
 > **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
 
-> **Standard checks notice (9 December 2026).** Notes are added for 4 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+> **Standard checks notice (9 December 2026).** Notes are added for 4 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
 ## Key Verified Findings
 
@@ -43,7 +43,7 @@ For `TIC 190943559` and `TIC 78685651` the hosts are hot stars with few usable l
 
 ![Gaia DR4 epoch radial velocities of the four candidates folded at the TESS transit period](figures/fig3_epoch_rv_folds.png)
 
-Files added with this correction: `data/as009_epoch_rv_fold_summary.csv` (one row per candidate), `data/as009_epoch_rv_measurements.csv` (every valid epoch used), and `figures/fig3_epoch_rv_folds.png`. The verifier now refits the orbits from the measurement table. The original Bayesian validation tables are kept unchanged as the record of the first release, and the archived Zenodo record and the `v1.0.0` zip predate this correction.
+Files added with this correction: `data/as009_epoch_rv_fold_summary.csv` (one row per candidate), `data/as009_epoch_rv_measurements.csv` (every valid epoch used), and `figures/fig3_epoch_rv_folds.png`. The verifier now refits the orbits from the measurement table. The original Bayesian validation tables are kept unchanged as the record of the first release, and the first archived Zenodo record (1.0.0) and the `v1.0.0` zip predate this correction.
 
 ## Quick Verification (Zero External Dependencies)
 
