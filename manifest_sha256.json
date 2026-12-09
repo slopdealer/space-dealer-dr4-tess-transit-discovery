@@ -3,8 +3,8 @@
   "version": "1.0.1",
   "files": {
     ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
-    ".zenodo.json": "d1e94b8adf37997a1e27c8ad50d8437e9e3d93035d320ec1f7508a9c5bcb05fc",
-    "CITATION.cff": "f7cfb4734a299d71d8f9ff9379932bba00c8410606d43f25cae97e13076384be",
+    ".zenodo.json": "2be221b1785449b68a8cacc9055d4c313bdba6bdd49d02c2d819e17a030eeb03",
+    "CITATION.cff": "5cc5f02178a54c29c7b1ba86ba7cf466dc622998db96be58d546190785b4e0f3",
     "data/as009_epoch_rv_fold_summary.csv": "44c119814cf1245adcd1d42a2714f0802d371e1e9f1befcdc6a72576fd8b5c1f",
     "data/as009_epoch_rv_measurements.csv": "49ba3f33ea1c3810ea1a92a5c5f49cff0ddb7f8b245f9b09a72b0730d4b4d6ea",
     "data/as009_stage1_summary.json": "d6ee20fd0f66f1aba304168d163fb20a81f8c8cb2f9dd7b2c3d674976f4b20a5",
