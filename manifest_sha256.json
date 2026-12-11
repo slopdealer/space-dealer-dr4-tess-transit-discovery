@@ -3,8 +3,8 @@
   "version": "1.0.1",
   "files": {
     ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
-    ".zenodo.json": "429d9b135297b5c107bdb0c20da137ccbffbd2c6fdd8ed5bcc2a68054b624a8f",
-    "CITATION.cff": "f0f0f9b2ba4124c404bb0efffae2bbf95c59266317e449e0e5d05a5e3fd74cf3",
+    ".zenodo.json": "7883401155806be6fecc629bf198dbcfabdc539c63fdfdf0e5a7d7b6a876d297",
+    "CITATION.cff": "3517582260d0489da8db2865cd7ca43560950ee87bf8b5fc257cdde7fa6b339e",
     "data/as009_epoch_rv_fold_summary.csv": "44c119814cf1245adcd1d42a2714f0802d371e1e9f1befcdc6a72576fd8b5c1f",
     "data/as009_epoch_rv_measurements.csv": "49ba3f33ea1c3810ea1a92a5c5f49cff0ddb7f8b245f9b09a72b0730d4b4d6ea",
     "data/as009_stage1_summary.json": "d6ee20fd0f66f1aba304168d163fb20a81f8c8cb2f9dd7b2c3d674976f4b20a5",
@@ -25,6 +25,7 @@
     "LICENSE": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4",
     "README.md": "5f40d4012662f318dc2267c0498943edaac8640672d575c7480bbe3e8e98b999",
     "scripts/make_as009_figures.py": "fcf8cf232b6779b0e79ab55087281e9696e3793ef789569a6b48a212d3835b48",
-    "verify_dr4_tess_transit_bundle.py": "6c7898ed612d5b24c5c860e4a30198fd1b84c203e2affde4ff45a76b41f0367d"
+    "verify_dr4_tess_transit_bundle.py": "6c7898ed612d5b24c5c860e4a30198fd1b84c203e2affde4ff45a76b41f0367d",
+    "data/catalogue_audit_20261211.csv": "4abd0749dc457d0e5522e0e74aabcf63042806ae0d4f7994187061827255b59f"
   }
 }
