@@ -3,8 +3,8 @@
   "version": "1.0.1",
   "files": {
     ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
-    ".zenodo.json": "2be221b1785449b68a8cacc9055d4c313bdba6bdd49d02c2d819e17a030eeb03",
-    "CITATION.cff": "5cc5f02178a54c29c7b1ba86ba7cf466dc622998db96be58d546190785b4e0f3",
+    ".zenodo.json": "429d9b135297b5c107bdb0c20da137ccbffbd2c6fdd8ed5bcc2a68054b624a8f",
+    "CITATION.cff": "f0f0f9b2ba4124c404bb0efffae2bbf95c59266317e449e0e5d05a5e3fd74cf3",
     "data/as009_epoch_rv_fold_summary.csv": "44c119814cf1245adcd1d42a2714f0802d371e1e9f1befcdc6a72576fd8b5c1f",
     "data/as009_epoch_rv_measurements.csv": "49ba3f33ea1c3810ea1a92a5c5f49cff0ddb7f8b245f9b09a72b0730d4b4d6ea",
     "data/as009_stage1_summary.json": "d6ee20fd0f66f1aba304168d163fb20a81f8c8cb2f9dd7b2c3d674976f4b20a5",
@@ -23,7 +23,7 @@
     "figures/fig2_platinum_dr4_tess_discoveries.png": "eb980166532a2fffdeced85c2d6324ed9371f1189702752ee4bd8c9dbc1b041e",
     "figures/fig3_epoch_rv_folds.png": "3966a3adf5772bd57fccf24f40f00c04941e76223bf2a197da3b5d8d865cae41",
     "LICENSE": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4",
-    "README.md": "330202ee440be5bf821e6bd22549429721eb533ea51599d733248638031a55db",
+    "README.md": "5f40d4012662f318dc2267c0498943edaac8640672d575c7480bbe3e8e98b999",
     "scripts/make_as009_figures.py": "fcf8cf232b6779b0e79ab55087281e9696e3793ef789569a6b48a212d3835b48",
     "verify_dr4_tess_transit_bundle.py": "6c7898ed612d5b24c5c860e4a30198fd1b84c203e2affde4ff45a76b41f0367d"
   }

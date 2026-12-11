@@ -1,7 +1,7 @@
 {
   "title": "An 8-year TESS, pixel-level, Gaia DR4 radial-velocity and Bayesian false-positive audit of Gaia DR4 planetary transit candidates (AS-009)",
   "upload_type": "dataset",
-  "description": "Among 221 confirmed planets with periods in Gaia DR4 vari_planetary_transit, 133 (60.2%) of the Gaia periods match neither the known period nor a simple harmonic of it. Vetting 169 bright Gaia DR4 transit candidates that are not TESS planet candidates with 8 years of TESS data, we classed 59 of the 91 with recovered dips as eclipsing binaries and 25 as blends with neighbouring stars. Four giant-sized candidates passed a Bayesian false-positive test, but Gaia DR4 epoch velocities show that one (TIC 146812393) is a low-mass star and give no mass constraint for two (TIC 190943559, TIC 78685651). Only TIC 48068132, already published as a candidate by Binnenfeld et al. (2026), keeps a mass limit, below about 18 Jupiter masses. Version 1.1.0 (2026-12-09) carries the revised title and summary and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-009/",
+  "description": "Among 221 confirmed planets with periods in Gaia DR4 vari_planetary_transit, 133 (60.2%) of the Gaia periods match neither the known period nor a simple harmonic of it. Vetting 169 bright Gaia DR4 transit candidates that are not TESS planet candidates with 8 years of TESS data, we classed 59 of the 91 with recovered dips as eclipsing binaries and 25 as blends with neighbouring stars. Four giant-sized candidates passed a Bayesian false-positive test, but Gaia DR4 epoch velocities show that one (TIC 146812393) is a low-mass star and give no mass constraint for two (TIC 190943559, TIC 78685651). Only TIC 48068132, already published as a candidate by Binnenfeld et al. (2026), keeps a mass limit, below about 18 Jupiter masses. Version 1.2.0 (2026-12-11) adds a catalogue audit notice: 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-009/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -24,6 +24,6 @@
       "scheme": "url"
     }
   ],
-  "version": "1.1.0",
-  "publication_date": "2026-12-09"
+  "version": "1.2.0",
+  "publication_date": "2026-12-11"
 }
